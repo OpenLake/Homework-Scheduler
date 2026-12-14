@@ -110,13 +110,19 @@ Please keep pull requests focused and easy to review.
 
 ## How to Run Tests Locally
 
-This repository currently exposes linting through:
+This repository exposes linting through:
 
 ```bash
 npm run lint
 ```
 
-At the moment, there is no dedicated automated test script in `package.json`.
+and unit tests through:
+
+```bash
+npm test
+```
+
+The unit tests cover pure logic only, such as the mapping rules in `lib/`. There is no automated coverage of the UI or of anything that talks to MongoDB.
 
 Because of that, contributors should also perform a short manual validation of the affected flow, such as:
 
